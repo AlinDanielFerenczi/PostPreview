@@ -1,18 +1,18 @@
-# Welcome to React Router!
+# Post Preview
 
-A modern, production-ready template for building full-stack React applications using React Router.
-
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
+Preview how your content looks on social media platforms before you publish. Supports YouTube, LinkedIn, Instagram, and X with realistic mock layouts.
 
 ## Features
 
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
+- **YouTube Preview** — Channel page, search results, and recommended sidebar layouts
+- **LinkedIn Preview** — Feed post preview with desktop and mobile views
+- **Instagram Preview** — Feed, Reels, and Explore grid layouts
+- **Instagram Profile Preview** — Profile grid page with customizable bio, stats, and highlights
+- **X (Twitter) Preview** — Timeline feed with text, image, and quote post types
+- **Custom Aesthetic** — Create your own color palette or choose from 10 built-in themes
+- **Dark / Light Mode** — Toggle between dark and light preview backgrounds
+- **Mobile / Desktop** — Switch device sizes to see how posts render on each
+- **Shuffle** — Randomize surrounding content positions
 
 ## Getting Started
 
@@ -26,7 +26,7 @@ npm install
 
 ### Development
 
-Start the development server with HMR:
+Start the development server:
 
 ```bash
 npm run dev
@@ -55,33 +55,6 @@ docker build -t my-app .
 docker run -p 3000:3000 my-app
 ```
 
-The containerized application can be deployed to any platform that supports Docker, including:
-
-- AWS ECS
-- Google Cloud Run
-- Azure Container Apps
-- Digital Ocean App Platform
-- Fly.io
-- Railway
-
-### DIY Deployment
-
-If you're familiar with deploying Node applications, the built-in app server is production-ready.
-
-Make sure to deploy the output of `npm run build`
-
-```
-├── package.json
-├── package-lock.json (or pnpm-lock.yaml, or bun.lockb)
-├── build/
-│   ├── client/    # Static assets
-│   └── server/    # Server-side code
-```
-
-## Styling
-
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
-
 ---
 
-Built with ❤️ using React Router.
+Made by Alin D. Ferenczi @ [Venture Chain](https://venture-chain.com)
