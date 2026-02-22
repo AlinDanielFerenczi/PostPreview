@@ -58,7 +58,7 @@ function UserReelThumb({
 					className="w-full h-full object-cover"
 				/>
 			) : (
-				<div className="w-full h-full bg-gradient-to-br from-purple-600 to-pink-500 flex items-center justify-center">
+				<div className="w-full h-full bg-linear-to-br from-purple-600 to-pink-500 flex items-center justify-center">
 					<svg
 						className="w-10 h-10 text-white/60"
 						fill="none"
@@ -232,7 +232,7 @@ function UserFullScreenReel({
 					className="w-full h-full object-cover"
 				/>
 			) : (
-				<div className="w-full h-full bg-gradient-to-br from-purple-600 to-pink-500 flex items-center justify-center">
+				<div className="w-full h-full bg-linear-to-br from-purple-600 to-pink-500 flex items-center justify-center">
 					<svg
 						className="w-16 h-16 text-white/40"
 						fill="none"

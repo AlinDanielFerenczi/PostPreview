@@ -94,7 +94,7 @@ function UserGridCell({ post }: { post: InstagramPreviewProps["post"] }) {
 					className="w-full h-full object-cover"
 				/>
 			) : (
-				<div className="w-full h-full bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center">
+				<div className="w-full h-full bg-linear-to-br from-purple-500 to-pink-500 flex items-center justify-center">
 					<svg
 						className="w-8 h-8 text-white/50"
 						fill="none"

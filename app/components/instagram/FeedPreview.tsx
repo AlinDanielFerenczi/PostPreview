@@ -319,7 +319,7 @@ function StoriesBar({ dark }: { dark: boolean }) {
 									? dark
 										? "bg-[#333] border-2 border-[#444]"
 										: "bg-[#f0f0f0] border-2 border-[#ddd]"
-									: "bg-gradient-to-br from-yellow-400 via-pink-500 to-purple-600 p-[2px]"
+									: "bg-linear-to-br from-yellow-400 via-pink-500 to-purple-600 p-0.5"
 							}`}
 						>
 							{i > 0 && (

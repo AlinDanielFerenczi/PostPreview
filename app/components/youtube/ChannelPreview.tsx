@@ -67,7 +67,7 @@ function UserVideoCard({
 	post,
 	darkMode,
 	scale,
-}: PreviewProps & { scale: number }) {
+}: Omit<PreviewProps, "shuffleKey"> & { scale: number }) {
 	return (
 		<div className="flex flex-col gap-3 cursor-pointer group">
 			{/* Thumbnail */}

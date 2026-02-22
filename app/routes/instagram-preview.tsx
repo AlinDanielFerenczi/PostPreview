@@ -13,7 +13,7 @@ import { SearchPreview } from "~/components/instagram/SearchPreview";
 
 export function meta({}: Route.MetaArgs) {
 	return [
-		{ title: "Instagram Post Preview" },
+		{ title: "Instagram Post Preview | Small Post Previewer" },
 		{
 			name: "description",
 			content: "Preview how your post looks on Instagram",
@@ -171,7 +171,7 @@ export default function InstagramPreviewPage() {
 			{/* Header */}
 			<header className="bg-white border-b border-gray-200 px-6 py-4 flex items-center justify-between">
 				<div className="flex items-center gap-3">
-					<div className="bg-gradient-to-br from-yellow-400 via-pink-500 to-purple-600 text-white rounded-lg p-1.5">
+					<div className="bg-linear-to-br from-yellow-400 via-pink-500 to-purple-600 text-white rounded-lg p-1.5">
 						<svg
 							className="w-5 h-5"
 							viewBox="0 0 24 24"
@@ -566,7 +566,7 @@ export default function InstagramPreviewPage() {
 									</div>
 									<button
 										onClick={handleApplyCustomTheme}
-										className="w-full py-2 rounded-lg bg-gradient-to-r from-pink-500 to-purple-600 text-white text-sm font-semibold hover:from-pink-600 hover:to-purple-700 transition-colors cursor-pointer"
+										className="w-full py-2 rounded-lg bg-linear-to-r from-pink-500 to-purple-600 text-white text-sm font-semibold hover:from-pink-600 hover:to-purple-700 transition-colors cursor-pointer"
 									>
 										Apply Custom Theme
 									</button>

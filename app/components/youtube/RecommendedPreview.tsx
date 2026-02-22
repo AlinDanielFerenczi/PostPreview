@@ -105,7 +105,7 @@ function RecommendedCard({
 	darkMode,
 	device,
 	scale,
-}: PreviewProps & { scale: number }) {
+}: Omit<PreviewProps, "shuffleKey"> & { scale: number }) {
 	const isMobile = device === "mobile";
 
 	if (isMobile) {

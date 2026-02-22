@@ -8,7 +8,7 @@ import { FeedPreview } from "~/components/linkedin/FeedPreview";
 
 export function meta({}: Route.MetaArgs) {
 	return [
-		{ title: "LinkedIn Post Preview" },
+		{ title: "LinkedIn Post Preview | Small Post Previewer" },
 		{
 			name: "description",
 			content: "Preview how your post looks on LinkedIn",

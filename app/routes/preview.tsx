@@ -11,7 +11,7 @@ import { RecommendedPreview } from "~/components/youtube/RecommendedPreview";
 
 export function meta({}: Route.MetaArgs) {
 	return [
-		{ title: "YouTube Post Preview" },
+		{ title: "YouTube Post Preview | Small Post Previewer" },
 		{
 			name: "description",
 			content: "Preview how your video post looks on YouTube",

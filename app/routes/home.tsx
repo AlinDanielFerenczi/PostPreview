@@ -3,7 +3,7 @@ import { Link } from "react-router";
 
 export function meta({}: Route.MetaArgs) {
 	return [
-		{ title: "Post Preview" },
+		{ title: "Small Post Previewer" },
 		{
 			name: "description",
 			content: "Preview your posts across social platforms",
@@ -19,7 +19,7 @@ export default function Home() {
 		>
 			<div className="text-center max-w-xl">
 				<h1 className="text-3xl font-bold text-gray-900 mb-2">
-					Post Preview
+					Small Post Previewer
 				</h1>
 				<p className="text-gray-600 mb-10">
 					See how your content looks before you publish
@@ -75,7 +75,7 @@ export default function Home() {
 						to="/instagram-preview"
 						className="group flex flex-col items-center gap-3 bg-white border border-gray-200 rounded-2xl px-8 py-8 shadow-sm hover:shadow-md hover:border-pink-300 transition-all w-56"
 					>
-						<div className="bg-gradient-to-br from-yellow-400 via-pink-500 to-purple-600 text-white rounded-2xl p-3 group-hover:scale-105 transition-transform">
+						<div className="bg-linear-to-br from-yellow-400 via-pink-500 to-purple-600 text-white rounded-2xl p-3 group-hover:scale-105 transition-transform">
 							<svg
 								className="w-10 h-10"
 								viewBox="0 0 24 24"
@@ -97,7 +97,7 @@ export default function Home() {
 						to="/instagram-profile"
 						className="group flex flex-col items-center gap-3 bg-white border border-gray-200 rounded-2xl px-8 py-8 shadow-sm hover:shadow-md hover:border-purple-300 transition-all w-56"
 					>
-						<div className="bg-gradient-to-br from-purple-500 via-pink-500 to-orange-400 text-white rounded-2xl p-3 group-hover:scale-105 transition-transform">
+						<div className="bg-linear-to-br from-purple-500 via-pink-500 to-orange-400 text-white rounded-2xl p-3 group-hover:scale-105 transition-transform">
 							<svg
 								className="w-10 h-10"
 								fill="none"

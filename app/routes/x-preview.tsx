@@ -5,7 +5,7 @@ import { FeedPreview } from "~/components/x/FeedPreview";
 
 export function meta({}: Route.MetaArgs) {
 	return [
-		{ title: "X Post Preview" },
+		{ title: "X Post Preview | Small Post Previewer" },
 		{
 			name: "description",
 			content: "Preview how your post looks on X (Twitter)",
@@ -71,8 +71,7 @@ export default function XPreviewPage() {
 		"Just shipped something I've been working on for months. Can't wait to share the details soon! 🚀\n\n#buildinpublic",
 	);
 	const [imageUrl, setImageUrl] = useState("");
-	const [postType, setPostType] =
-		useState<XPostData["postType"]>("text");
+	const [postType, setPostType] = useState<XPostData["postType"]>("text");
 	const [quotedHandle, setQuotedHandle] = useState("");
 	const [quotedContent, setQuotedContent] = useState("");
 

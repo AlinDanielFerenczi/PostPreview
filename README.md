@@ -1,4 +1,4 @@
-# Post Preview
+# Small Post Previewer
 
 Preview how your content looks on social media platforms before you publish. Supports YouTube, LinkedIn, Instagram, and X with realistic mock layouts.
 

@@ -1,3 +1,4 @@
+import type { JSX } from "react";
 import type { InstagramProfilePreviewProps } from "./types";
 import { shuffleArray, formatCount } from "./sampleData";
 
@@ -193,7 +194,7 @@ function UserGridPost({ imageUrl }: { imageUrl: string }) {
 					className="w-full h-full object-cover"
 				/>
 			) : (
-				<div className="w-full h-full bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center">
+				<div className="w-full h-full bg-linear-to-br from-purple-500 to-pink-500 flex items-center justify-center">
 					<svg
 						className="w-8 h-8 text-white/50"
 						fill="none"
@@ -263,11 +264,11 @@ export function ProfilePreview({
 		<img
 			src={post.avatarUrl}
 			alt=""
-			className={`${isMobile ? "w-20 h-20" : "w-[150px] h-[150px]"} rounded-full object-cover`}
+			className={`${isMobile ? "w-20 h-20" : "w-37.5 h-37.5"} rounded-full object-cover`}
 		/>
 	) : (
 		<div
-			className={`${isMobile ? "w-20 h-20" : "w-[150px] h-[150px]"} rounded-full flex items-center justify-center text-2xl font-bold ${
+			className={`${isMobile ? "w-20 h-20" : "w-37.5 h-37.5"} rounded-full flex items-center justify-center text-2xl font-bold ${
 				dark ? "bg-[#333] text-[#aaa]" : "bg-[#e0e0e0] text-[#666]"
 			}`}
 		>
@@ -278,7 +279,7 @@ export function ProfilePreview({
 	/* ---- Mobile Layout ---- */
 	if (isMobile) {
 		return (
-			<div className={`${bgColor} min-h-[600px]`}>
+			<div className={`${bgColor} min-h-150`}>
 				{/* Top bar */}
 				<div
 					className={`flex items-center justify-between px-4 py-2.5 border-b ${border}`}
@@ -333,9 +334,9 @@ export function ProfilePreview({
 					<div className="flex items-center gap-6 mb-3">
 						{/* Avatar with story ring */}
 						<div className="shrink-0">
-							<div className="p-[2px] rounded-full bg-gradient-to-br from-yellow-400 via-pink-500 to-purple-600">
+							<div className="p-0.5 rounded-full bg-linear-to-br from-yellow-400 via-pink-500 to-purple-600">
 								<div
-									className={`p-[2px] rounded-full ${dark ? "bg-black" : "bg-white"}`}
+									className={`p-0.5 rounded-full ${dark ? "bg-black" : "bg-white"}`}
 								>
 									{avatar}
 								</div>
@@ -488,12 +489,12 @@ export function ProfilePreview({
 
 	/* ---- Desktop Layout ---- */
 	return (
-		<div className={`${bgColor} min-h-[600px]`}>
+		<div className={`${bgColor} min-h-150`}>
 			{/* Top nav */}
 			<div className={`border-b ${border} px-5`}>
-				<div className="max-w-[935px] mx-auto flex items-center justify-between py-2.5">
+				<div className="max-w-233.75 mx-auto flex items-center justify-between py-2.5">
 					<svg
-						className={`h-[29px] ${textPrimary}`}
+						className={`h-7.25 ${textPrimary}`}
 						viewBox="0 0 103 29"
 						fill="currentColor"
 					>
@@ -544,13 +545,13 @@ export function ProfilePreview({
 			</div>
 
 			{/* Profile section */}
-			<div className="max-w-[935px] mx-auto pt-8 pb-4 px-5">
+			<div className="max-w-233.75 mx-auto pt-8 pb-4 px-5">
 				<div className="flex gap-20 items-start mb-10">
 					{/* Avatar */}
 					<div className="shrink-0">
-						<div className="p-[3px] rounded-full bg-gradient-to-br from-yellow-400 via-pink-500 to-purple-600">
+						<div className="p-0.75 rounded-full bg-linear-to-br from-yellow-400 via-pink-500 to-purple-600">
 							<div
-								className={`p-[3px] rounded-full ${dark ? "bg-black" : "bg-white"}`}
+								className={`p-0.75 rounded-full ${dark ? "bg-black" : "bg-white"}`}
 							>
 								{avatar}
 							</div>
@@ -665,7 +666,7 @@ export function ProfilePreview({
 
 			{/* Tab bar */}
 			<div className={`border-t ${border}`}>
-				<div className="max-w-[935px] mx-auto flex justify-center gap-16">
+				<div className="max-w-233.75 mx-auto flex justify-center gap-16">
 					{(["posts", "reels", "tagged"] as ProfileTab[]).map(
 						(tab) => (
 							<button
@@ -691,7 +692,7 @@ export function ProfilePreview({
 			</div>
 
 			{/* Grid */}
-			<div className="max-w-[935px] mx-auto px-5 py-1">
+			<div className="max-w-233.75 mx-auto px-5 py-1">
 				<div className="grid grid-cols-3 gap-1">{gridCells}</div>
 			</div>
 		</div>
